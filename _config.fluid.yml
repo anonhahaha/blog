@@ -1,0 +1,240 @@
+favicon: /img/fluid.png
+apple_touch_icon: /img/fluid.png
+
+force_https: true
+
+code:
+  copy_btn: true
+  language:
+    enable: true
+    default: TEXT
+  highlight:
+    enable: true
+    line_number: true
+    lib: highlightjs
+    highlightjs:
+      style: github gist
+      style_dark: atom-one-dark
+
+fun_features:
+  typing:
+    enable: true
+    typeSpeed: 70
+    cursorChar: _
+    loop: false
+    scope:
+      - home
+  anchorjs:
+    enable: true
+    element: h1,h2,h3,h4,h5,h6
+    placement: left
+    visible: hover
+  progressbar:
+    enable: true
+    height_px: 3
+    color: '#6f8f72'
+    options:
+      showSpinner: false
+      trickleSpeed: 100
+
+dark_mode:
+  enable: true
+  default: auto
+
+color:
+  body_bg_color: '#f4f1ea'
+  body_bg_color_dark: '#171b1f'
+  navbar_bg_color: '#24302b'
+  navbar_bg_color_dark: '#11171b'
+  navbar_text_color: '#fffaf0'
+  navbar_text_color_dark: '#e8e3d8'
+  subtitle_color: '#fffaf0'
+  subtitle_color_dark: '#eee8dd'
+  text_color: '#28302b'
+  text_color_dark: '#d5d0c7'
+  sec_text_color: '#68746c'
+  sec_text_color_dark: '#a7ada4'
+  board_color: '#fffdf8'
+  board_color_dark: '#23282d'
+  post_text_color: '#28302b'
+  post_text_color_dark: '#d5d0c7'
+  post_heading_color: '#1e2b25'
+  post_heading_color_dark: '#f0eadf'
+  post_link_color: '#4f7d57'
+  post_link_color_dark: '#9ac28f'
+  link_hover_color: '#8b5e34'
+  link_hover_color_dark: '#d6ae78'
+  link_hover_bg_color: '#efe6d8'
+  link_hover_bg_color_dark: '#313941'
+  line_color: '#ded5c7'
+  line_color_dark: '#3e464f'
+  scrollbar_color: '#b9ad9c'
+  scrollbar_color_dark: '#68727a'
+  scrollbar_hover_color: '#8d826f'
+  scrollbar_hover_color_dark: '#9fa8af'
+  button_bg_color: transparent
+  button_bg_color_dark: transparent
+  button_hover_bg_color: '#eee5d7'
+  button_hover_bg_color_dark: '#35414a'
+
+font:
+  font_size: 16px
+  font_family: '"Noto Serif SC", "LXGW WenKai", "Source Han Serif SC", serif'
+  letter_spacing: 0
+  code_font_size: 85%
+
+custom_css:
+  - /css/custom.css
+
+navbar:
+  blog_title: 个人博客
+  ground_glass:
+    enable: true
+    px: 8
+    alpha: 0.78
+  menu:
+    - { key: home, name: 首页, link: /, icon: iconfont icon-home-fill }
+    - { key: archive, name: 归档, link: /archives/, icon: iconfont icon-archive-fill }
+    - { key: category, name: 分类, link: /categories/, icon: iconfont icon-category-fill }
+    - { key: tag, name: 标签, link: /tags/, icon: iconfont icon-tags-fill }
+    - { key: about, name: 关于, link: /about/, icon: iconfont icon-user-fill }
+
+search:
+  enable: true
+  path: /local-search.xml
+  generate_path: /local-search.xml
+  field: post
+  content: true
+
+banner:
+  random_img: false
+  parallax: true
+  width_height_ratio: 1.0
+
+index:
+  banner_img: /img/default.png
+  banner_img_height: 82
+  banner_mask_alpha: 0.35
+  slogan:
+    enable: true
+    text:
+      - 写一点技术，也写一点生活。
+      - 把正在发生的想法，慢慢放进这里。
+      - 代码之外，仍然有许多值得记录的东西。
+    api:
+      enable: false
+  auto_excerpt:
+    enable: true
+  post_url_target: _self
+  post_meta:
+    date: true
+    category: true
+    tag: true
+  post_sticky:
+    enable: true
+    icon: iconfont icon-top
+
+post:
+  banner_img: /img/default.png
+  banner_img_height: 58
+  banner_mask_alpha: 0.35
+  default_index_img:
+  meta:
+    author:
+      enable: false
+    date:
+      enable: true
+      format: LL
+    wordcount:
+      enable: true
+    min2read:
+      enable: true
+      awl: 2
+      wpm: 180
+    views:
+      enable: false
+  toc:
+    enable: true
+    expand_all: true
+    placement: right
+    headingSelector: h1,h2,h3,h4,h5,h6
+    collapseDepth: 0
+  copyright:
+    enable: true
+    license: BY-NC-SA
+    author:
+      enable: true
+    post_date:
+      enable: true
+      format: LL
+    update_date:
+      enable: false
+  prev_next:
+    enable: true
+  image_caption:
+    enable: true
+  image_zoom:
+    enable: true
+    img_url_replace: ['', '']
+  comments:
+    enable: false
+
+archive:
+  banner_img: /img/default.png
+  banner_img_height: 42
+  banner_mask_alpha: 0.35
+
+category:
+  enable: true
+  banner_img: /img/default.png
+  banner_img_height: 42
+  banner_mask_alpha: 0.35
+  order_by: -length
+  collapse_depth: 0
+  post_order_by: -date
+  post_limit: 10
+
+tag:
+  enable: true
+  banner_img: /img/default.png
+  banner_img_height: 42
+  banner_mask_alpha: 0.35
+  tagcloud:
+    min_font: 15
+    max_font: 30
+    unit: px
+    start_color: '#8b7e6b'
+    end_color: '#4f7d57'
+
+about:
+  enable: true
+  banner_img: /img/default.png
+  banner_img_height: 48
+  banner_mask_alpha: 0.35
+  avatar: /img/avatar.png
+  name: 博客主人
+  intro: 写随笔，也写技术；记录项目、阅读、日常和一些还没成形的念头。
+  icons:
+    - { class: iconfont icon-github-fill, link: https://github.com/anonhahaha, tip: GitHub }
+
+page:
+  banner_img: /img/default.png
+  banner_img_height: 48
+  banner_mask_alpha: 0.35
+
+page404:
+  enable: true
+  banner_img: /img/default.png
+  banner_img_height: 70
+  banner_mask_alpha: 0.35
+  redirect_delay: 5000
+
+links:
+  enable: false
+
+footer:
+  content: '由 <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> 与 <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 驱动'
+  statistics:
+    enable: false
+  beian:
+    enable: false
